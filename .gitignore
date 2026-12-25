@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Generated Big Data Lakehouse, 60d history & binary ML artifacts
+# (Automatically regenerated on first run via start_local.ps1)
+data/lakehouse/bronze/
+data/lakehouse/silver/
+data/lakehouse/gold/
+data/reference/*.parquet
+data/models/*.joblib
+
+# OS / Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

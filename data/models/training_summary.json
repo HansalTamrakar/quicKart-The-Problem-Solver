@@ -1,0 +1,16 @@
+{
+  "eta_model": {
+    "mae_minutes": 0.242,
+    "r2_score": 0.9758,
+    "train_rows": 55992
+  },
+  "demand_forecast_model": {
+    "mae_units": 0.516,
+    "r2_score": 0.1785,
+    "train_rows": 202657
+  },
+  "basket_rules": {
+    "skus_with_rules": 21,
+    "total_orders_mined": 70070
+  }
+}

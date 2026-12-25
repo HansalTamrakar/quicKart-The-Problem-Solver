@@ -1,0 +1,950 @@
+{
+  "total_orders_mined": 70070,
+  "skus_with_rules": 21,
+  "rules": {
+    "SKU-0001": [
+      {
+        "sku": "SKU-0161",
+        "name": "Haldiram Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 40.0,
+        "support": 0.07537,
+        "confidence": 0.957,
+        "lift": 7.95,
+        "co_orders": 5281
+      },
+      {
+        "sku": "SKU-0561",
+        "name": "Amul Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 70.0,
+        "support": 0.07537,
+        "confidence": 0.957,
+        "lift": 7.7,
+        "co_orders": 5281
+      },
+      {
+        "sku": "SKU-0401",
+        "name": "Modern Whole Wheat Bread (200g)",
+        "category": "Bread & Bakery",
+        "unit_price_inr": 180.0,
+        "support": 0.07538,
+        "confidence": 0.957,
+        "lift": 7.63,
+        "co_orders": 5282
+      }
+    ],
+    "SKU-0161": [
+      {
+        "sku": "SKU-0001",
+        "name": "Tata Tea Assam Gold Tea (100g)",
+        "category": "Tea & Coffee",
+        "unit_price_inr": 275.0,
+        "support": 0.07537,
+        "confidence": 0.626,
+        "lift": 7.95,
+        "co_orders": 5281
+      },
+      {
+        "sku": "SKU-0561",
+        "name": "Amul Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 70.0,
+        "support": 0.07535,
+        "confidence": 0.626,
+        "lift": 5.04,
+        "co_orders": 5280
+      },
+      {
+        "sku": "SKU-0401",
+        "name": "Modern Whole Wheat Bread (200g)",
+        "category": "Bread & Bakery",
+        "unit_price_inr": 180.0,
+        "support": 0.07541,
+        "confidence": 0.627,
+        "lift": 5.0,
+        "co_orders": 5284
+      },
+      {
+        "sku": "SKU-1241",
+        "name": "Paper Boat Tender Coconut Water (250ml)",
+        "category": "Beverages",
+        "unit_price_inr": 40.0,
+        "support": 0.04134,
+        "confidence": 0.344,
+        "lift": 8.05,
+        "co_orders": 2897
+      },
+      {
+        "sku": "SKU-0166",
+        "name": "Chitale Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 30.0,
+        "support": 0.04134,
+        "confidence": 0.344,
+        "lift": 7.68,
+        "co_orders": 2897
+      },
+      {
+        "sku": "SKU-1421",
+        "name": "Maggi 2-Min Masala Noodles (70g)",
+        "category": "Instant & Frozen",
+        "unit_price_inr": 265.0,
+        "support": 0.04136,
+        "confidence": 0.344,
+        "lift": 4.99,
+        "co_orders": 2898
+      }
+    ],
+    "SKU-0401": [
+      {
+        "sku": "SKU-0561",
+        "name": "Amul Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 70.0,
+        "support": 0.12313,
+        "confidence": 0.983,
+        "lift": 7.91,
+        "co_orders": 8628
+      },
+      {
+        "sku": "SKU-0001",
+        "name": "Tata Tea Assam Gold Tea (100g)",
+        "category": "Tea & Coffee",
+        "unit_price_inr": 275.0,
+        "support": 0.07538,
+        "confidence": 0.602,
+        "lift": 7.63,
+        "co_orders": 5282
+      },
+      {
+        "sku": "SKU-0161",
+        "name": "Haldiram Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 40.0,
+        "support": 0.07541,
+        "confidence": 0.602,
+        "lift": 5.0,
+        "co_orders": 5284
+      },
+      {
+        "sku": "SKU-0567",
+        "name": "FarmFresh Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 240.0,
+        "support": 0.04782,
+        "confidence": 0.382,
+        "lift": 7.87,
+        "co_orders": 3351
+      },
+      {
+        "sku": "SKU-0565",
+        "name": "Provilac Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 395.0,
+        "support": 0.04789,
+        "confidence": 0.382,
+        "lift": 3.85,
+        "co_orders": 3356
+      }
+    ],
+    "SKU-0561": [
+      {
+        "sku": "SKU-0401",
+        "name": "Modern Whole Wheat Bread (200g)",
+        "category": "Bread & Bakery",
+        "unit_price_inr": 180.0,
+        "support": 0.12313,
+        "confidence": 0.991,
+        "lift": 7.91,
+        "co_orders": 8628
+      },
+      {
+        "sku": "SKU-0001",
+        "name": "Tata Tea Assam Gold Tea (100g)",
+        "category": "Tea & Coffee",
+        "unit_price_inr": 275.0,
+        "support": 0.07537,
+        "confidence": 0.607,
+        "lift": 7.7,
+        "co_orders": 5281
+      },
+      {
+        "sku": "SKU-0161",
+        "name": "Haldiram Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 40.0,
+        "support": 0.07535,
+        "confidence": 0.607,
+        "lift": 5.04,
+        "co_orders": 5280
+      },
+      {
+        "sku": "SKU-0567",
+        "name": "FarmFresh Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 240.0,
+        "support": 0.04782,
+        "confidence": 0.385,
+        "lift": 7.94,
+        "co_orders": 3351
+      },
+      {
+        "sku": "SKU-0565",
+        "name": "Provilac Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 395.0,
+        "support": 0.04784,
+        "confidence": 0.385,
+        "lift": 3.88,
+        "co_orders": 3352
+      }
+    ],
+    "SKU-0003": [
+      {
+        "sku": "SKU-0170",
+        "name": "Balaji Aloo Bhujia (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 65.0,
+        "support": 0.05116,
+        "confidence": 0.936,
+        "lift": 17.08,
+        "co_orders": 3585
+      },
+      {
+        "sku": "SKU-0565",
+        "name": "Provilac Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 395.0,
+        "support": 0.05119,
+        "confidence": 0.936,
+        "lift": 9.42,
+        "co_orders": 3587
+      }
+    ],
+    "SKU-0170": [
+      {
+        "sku": "SKU-0003",
+        "name": "Wagh Bakri Assam Gold Tea (100g)",
+        "category": "Tea & Coffee",
+        "unit_price_inr": 140.0,
+        "support": 0.05116,
+        "confidence": 0.934,
+        "lift": 17.08,
+        "co_orders": 3585
+      },
+      {
+        "sku": "SKU-0565",
+        "name": "Provilac Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 395.0,
+        "support": 0.05116,
+        "confidence": 0.934,
+        "lift": 9.4,
+        "co_orders": 3585
+      }
+    ],
+    "SKU-0565": [
+      {
+        "sku": "SKU-0003",
+        "name": "Wagh Bakri Assam Gold Tea (100g)",
+        "category": "Tea & Coffee",
+        "unit_price_inr": 140.0,
+        "support": 0.05119,
+        "confidence": 0.515,
+        "lift": 9.42,
+        "co_orders": 3587
+      },
+      {
+        "sku": "SKU-0170",
+        "name": "Balaji Aloo Bhujia (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 65.0,
+        "support": 0.05116,
+        "confidence": 0.515,
+        "lift": 9.4,
+        "co_orders": 3585
+      },
+      {
+        "sku": "SKU-0567",
+        "name": "FarmFresh Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 240.0,
+        "support": 0.04784,
+        "confidence": 0.481,
+        "lift": 9.93,
+        "co_orders": 3352
+      },
+      {
+        "sku": "SKU-0561",
+        "name": "Amul Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 70.0,
+        "support": 0.04784,
+        "confidence": 0.481,
+        "lift": 3.88,
+        "co_orders": 3352
+      },
+      {
+        "sku": "SKU-0401",
+        "name": "Modern Whole Wheat Bread (200g)",
+        "category": "Bread & Bakery",
+        "unit_price_inr": 180.0,
+        "support": 0.04789,
+        "confidence": 0.482,
+        "lift": 3.85,
+        "co_orders": 3356
+      }
+    ],
+    "SKU-0002": [
+      {
+        "sku": "SKU-0764",
+        "name": "KisanConnect Desi Tomatoes (250g)",
+        "category": "Fruits & Vegetables",
+        "unit_price_inr": 315.0,
+        "support": 0.06171,
+        "confidence": 0.67,
+        "lift": 10.71,
+        "co_orders": 4324
+      },
+      {
+        "sku": "SKU-0404",
+        "name": "Wibs Whole Wheat Bread (200g)",
+        "category": "Bread & Bakery",
+        "unit_price_inr": 100.0,
+        "support": 0.06172,
+        "confidence": 0.671,
+        "lift": 10.47,
+        "co_orders": 4325
+      },
+      {
+        "sku": "SKU-0162",
+        "name": "Balaji Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 70.0,
+        "support": 0.06172,
+        "confidence": 0.671,
+        "lift": 10.32,
+        "co_orders": 4325
+      },
+      {
+        "sku": "SKU-0406",
+        "name": "Monginis Whole Wheat Bread (200g)",
+        "category": "Bread & Bakery",
+        "unit_price_inr": 65.0,
+        "support": 0.02654,
+        "confidence": 0.288,
+        "lift": 10.37,
+        "co_orders": 1860
+      },
+      {
+        "sku": "SKU-1422",
+        "name": "Yippee 2-Min Masala Noodles (70g)",
+        "category": "Instant & Frozen",
+        "unit_price_inr": 195.0,
+        "support": 0.02659,
+        "confidence": 0.289,
+        "lift": 10.28,
+        "co_orders": 1863
+      },
+      {
+        "sku": "SKU-1421",
+        "name": "Maggi 2-Min Masala Noodles (70g)",
+        "category": "Instant & Frozen",
+        "unit_price_inr": 265.0,
+        "support": 0.02656,
+        "confidence": 0.289,
+        "lift": 4.19,
+        "co_orders": 1861
+      }
+    ],
+    "SKU-0406": [
+      {
+        "sku": "SKU-1422",
+        "name": "Yippee 2-Min Masala Noodles (70g)",
+        "category": "Instant & Frozen",
+        "unit_price_inr": 195.0,
+        "support": 0.02653,
+        "confidence": 0.954,
+        "lift": 33.96,
+        "co_orders": 1859
+      },
+      {
+        "sku": "SKU-1421",
+        "name": "Maggi 2-Min Masala Noodles (70g)",
+        "category": "Instant & Frozen",
+        "unit_price_inr": 265.0,
+        "support": 0.02653,
+        "confidence": 0.954,
+        "lift": 13.85,
+        "co_orders": 1859
+      },
+      {
+        "sku": "SKU-0002",
+        "name": "Brooke Bond Assam Gold Tea (100g)",
+        "category": "Tea & Coffee",
+        "unit_price_inr": 305.0,
+        "support": 0.02654,
+        "confidence": 0.954,
+        "lift": 10.37,
+        "co_orders": 1860
+      }
+    ],
+    "SKU-1421": [
+      {
+        "sku": "SKU-1241",
+        "name": "Paper Boat Tender Coconut Water (250ml)",
+        "category": "Beverages",
+        "unit_price_inr": 40.0,
+        "support": 0.04133,
+        "confidence": 0.6,
+        "lift": 14.06,
+        "co_orders": 2896
+      },
+      {
+        "sku": "SKU-0166",
+        "name": "Chitale Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 30.0,
+        "support": 0.04133,
+        "confidence": 0.6,
+        "lift": 13.42,
+        "co_orders": 2896
+      },
+      {
+        "sku": "SKU-0406",
+        "name": "Monginis Whole Wheat Bread (200g)",
+        "category": "Bread & Bakery",
+        "unit_price_inr": 65.0,
+        "support": 0.02653,
+        "confidence": 0.385,
+        "lift": 13.85,
+        "co_orders": 1859
+      },
+      {
+        "sku": "SKU-1422",
+        "name": "Yippee 2-Min Masala Noodles (70g)",
+        "category": "Instant & Frozen",
+        "unit_price_inr": 195.0,
+        "support": 0.02654,
+        "confidence": 0.385,
+        "lift": 13.72,
+        "co_orders": 1860
+      },
+      {
+        "sku": "SKU-0161",
+        "name": "Haldiram Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 40.0,
+        "support": 0.04136,
+        "confidence": 0.6,
+        "lift": 4.99,
+        "co_orders": 2898
+      },
+      {
+        "sku": "SKU-0002",
+        "name": "Brooke Bond Assam Gold Tea (100g)",
+        "category": "Tea & Coffee",
+        "unit_price_inr": 305.0,
+        "support": 0.02656,
+        "confidence": 0.386,
+        "lift": 4.19,
+        "co_orders": 1861
+      }
+    ],
+    "SKU-1422": [
+      {
+        "sku": "SKU-0406",
+        "name": "Monginis Whole Wheat Bread (200g)",
+        "category": "Bread & Bakery",
+        "unit_price_inr": 65.0,
+        "support": 0.02653,
+        "confidence": 0.945,
+        "lift": 33.96,
+        "co_orders": 1859
+      },
+      {
+        "sku": "SKU-1421",
+        "name": "Maggi 2-Min Masala Noodles (70g)",
+        "category": "Instant & Frozen",
+        "unit_price_inr": 265.0,
+        "support": 0.02654,
+        "confidence": 0.945,
+        "lift": 13.72,
+        "co_orders": 1860
+      },
+      {
+        "sku": "SKU-0002",
+        "name": "Brooke Bond Assam Gold Tea (100g)",
+        "category": "Tea & Coffee",
+        "unit_price_inr": 305.0,
+        "support": 0.02659,
+        "confidence": 0.947,
+        "lift": 10.28,
+        "co_orders": 1863
+      }
+    ],
+    "SKU-0567": [
+      {
+        "sku": "SKU-0565",
+        "name": "Provilac Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 395.0,
+        "support": 0.04784,
+        "confidence": 0.987,
+        "lift": 9.93,
+        "co_orders": 3352
+      },
+      {
+        "sku": "SKU-0561",
+        "name": "Amul Taaza Toned Milk (200g)",
+        "category": "Dairy & Eggs",
+        "unit_price_inr": 70.0,
+        "support": 0.04782,
+        "confidence": 0.986,
+        "lift": 7.94,
+        "co_orders": 3351
+      },
+      {
+        "sku": "SKU-0401",
+        "name": "Modern Whole Wheat Bread (200g)",
+        "category": "Bread & Bakery",
+        "unit_price_inr": 180.0,
+        "support": 0.04782,
+        "confidence": 0.986,
+        "lift": 7.87,
+        "co_orders": 3351
+      }
+    ],
+    "SKU-0762": [
+      {
+        "sku": "SKU-1001",
+        "name": "Aashirvaad Chakki Fresh Atta (500g)",
+        "category": "Staples & Grains",
+        "unit_price_inr": 235.0,
+        "support": 0.03696,
+        "confidence": 0.976,
+        "lift": 26.15,
+        "co_orders": 2590
+      },
+      {
+        "sku": "SKU-1004",
+        "name": "India Gate Chakki Fresh Atta (500g)",
+        "category": "Staples & Grains",
+        "unit_price_inr": 350.0,
+        "support": 0.03696,
+        "confidence": 0.976,
+        "lift": 26.02,
+        "co_orders": 2590
+      },
+      {
+        "sku": "SKU-1002",
+        "name": "Fortune Chakki Fresh Atta (500g)",
+        "category": "Staples & Grains",
+        "unit_price_inr": 640.0,
+        "support": 0.03696,
+        "confidence": 0.976,
+        "lift": 25.67,
+        "co_orders": 2590
+      }
+    ],
+    "SKU-1001": [
+      {
+        "sku": "SKU-1004",
+        "name": "India Gate Chakki Fresh Atta (500g)",
+        "category": "Staples & Grains",
+        "unit_price_inr": 350.0,
+        "support": 0.03696,
+        "confidence": 0.991,
+        "lift": 26.43,
+        "co_orders": 2590
+      },
+      {
+        "sku": "SKU-0762",
+        "name": "Sahyadri Desi Tomatoes (250g)",
+        "category": "Fruits & Vegetables",
+        "unit_price_inr": 235.0,
+        "support": 0.03696,
+        "confidence": 0.991,
+        "lift": 26.15,
+        "co_orders": 2590
+      },
+      {
+        "sku": "SKU-1002",
+        "name": "Fortune Chakki Fresh Atta (500g)",
+        "category": "Staples & Grains",
+        "unit_price_inr": 640.0,
+        "support": 0.03696,
+        "confidence": 0.991,
+        "lift": 26.07,
+        "co_orders": 2590
+      }
+    ],
+    "SKU-1002": [
+      {
+        "sku": "SKU-1001",
+        "name": "Aashirvaad Chakki Fresh Atta (500g)",
+        "category": "Staples & Grains",
+        "unit_price_inr": 235.0,
+        "support": 0.03696,
+        "confidence": 0.973,
+        "lift": 26.07,
+        "co_orders": 2590
+      },
+      {
+        "sku": "SKU-1004",
+        "name": "India Gate Chakki Fresh Atta (500g)",
+        "category": "Staples & Grains",
+        "unit_price_inr": 350.0,
+        "support": 0.03696,
+        "confidence": 0.973,
+        "lift": 25.94,
+        "co_orders": 2590
+      },
+      {
+        "sku": "SKU-0762",
+        "name": "Sahyadri Desi Tomatoes (250g)",
+        "category": "Fruits & Vegetables",
+        "unit_price_inr": 235.0,
+        "support": 0.03696,
+        "confidence": 0.973,
+        "lift": 25.67,
+        "co_orders": 2590
+      }
+    ],
+    "SKU-1004": [
+      {
+        "sku": "SKU-1001",
+        "name": "Aashirvaad Chakki Fresh Atta (500g)",
+        "category": "Staples & Grains",
+        "unit_price_inr": 235.0,
+        "support": 0.03696,
+        "confidence": 0.986,
+        "lift": 26.43,
+        "co_orders": 2590
+      },
+      {
+        "sku": "SKU-0762",
+        "name": "Sahyadri Desi Tomatoes (250g)",
+        "category": "Fruits & Vegetables",
+        "unit_price_inr": 235.0,
+        "support": 0.03696,
+        "confidence": 0.986,
+        "lift": 26.02,
+        "co_orders": 2590
+      },
+      {
+        "sku": "SKU-1002",
+        "name": "Fortune Chakki Fresh Atta (500g)",
+        "category": "Staples & Grains",
+        "unit_price_inr": 640.0,
+        "support": 0.03696,
+        "confidence": 0.986,
+        "lift": 25.94,
+        "co_orders": 2590
+      }
+    ],
+    "SKU-0162": [
+      {
+        "sku": "SKU-0764",
+        "name": "KisanConnect Desi Tomatoes (250g)",
+        "category": "Fruits & Vegetables",
+        "unit_price_inr": 315.0,
+        "support": 0.06171,
+        "confidence": 0.95,
+        "lift": 15.18,
+        "co_orders": 4324
+      },
+      {
+        "sku": "SKU-0404",
+        "name": "Wibs Whole Wheat Bread (200g)",
+        "category": "Bread & Bakery",
+        "unit_price_inr": 100.0,
+        "support": 0.06171,
+        "confidence": 0.95,
+        "lift": 14.83,
+        "co_orders": 4324
+      },
+      {
+        "sku": "SKU-0002",
+        "name": "Brooke Bond Assam Gold Tea (100g)",
+        "category": "Tea & Coffee",
+        "unit_price_inr": 305.0,
+        "support": 0.06172,
+        "confidence": 0.95,
+        "lift": 10.32,
+        "co_orders": 4325
+      }
+    ],
+    "SKU-0404": [
+      {
+        "sku": "SKU-0764",
+        "name": "KisanConnect Desi Tomatoes (250g)",
+        "category": "Fruits & Vegetables",
+        "unit_price_inr": 315.0,
+        "support": 0.06171,
+        "confidence": 0.964,
+        "lift": 15.4,
+        "co_orders": 4324
+      },
+      {
+        "sku": "SKU-0162",
+        "name": "Balaji Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 70.0,
+        "support": 0.06171,
+        "confidence": 0.964,
+        "lift": 14.83,
+        "co_orders": 4324
+      },
+      {
+        "sku": "SKU-0002",
+        "name": "Brooke Bond Assam Gold Tea (100g)",
+        "category": "Tea & Coffee",
+        "unit_price_inr": 305.0,
+        "support": 0.06172,
+        "confidence": 0.964,
+        "lift": 10.47,
+        "co_orders": 4325
+      }
+    ],
+    "SKU-0764": [
+      {
+        "sku": "SKU-0404",
+        "name": "Wibs Whole Wheat Bread (200g)",
+        "category": "Bread & Bakery",
+        "unit_price_inr": 100.0,
+        "support": 0.06171,
+        "confidence": 0.986,
+        "lift": 15.4,
+        "co_orders": 4324
+      },
+      {
+        "sku": "SKU-0162",
+        "name": "Balaji Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 70.0,
+        "support": 0.06171,
+        "confidence": 0.986,
+        "lift": 15.18,
+        "co_orders": 4324
+      },
+      {
+        "sku": "SKU-0002",
+        "name": "Brooke Bond Assam Gold Tea (100g)",
+        "category": "Tea & Coffee",
+        "unit_price_inr": 305.0,
+        "support": 0.06171,
+        "confidence": 0.986,
+        "lift": 10.71,
+        "co_orders": 4324
+      }
+    ],
+    "SKU-0166": [
+      {
+        "sku": "SKU-1241",
+        "name": "Paper Boat Tender Coconut Water (250ml)",
+        "category": "Beverages",
+        "unit_price_inr": 40.0,
+        "support": 0.04133,
+        "confidence": 0.924,
+        "lift": 21.65,
+        "co_orders": 2896
+      },
+      {
+        "sku": "SKU-1421",
+        "name": "Maggi 2-Min Masala Noodles (70g)",
+        "category": "Instant & Frozen",
+        "unit_price_inr": 265.0,
+        "support": 0.04133,
+        "confidence": 0.924,
+        "lift": 13.42,
+        "co_orders": 2896
+      },
+      {
+        "sku": "SKU-0161",
+        "name": "Haldiram Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 40.0,
+        "support": 0.04134,
+        "confidence": 0.924,
+        "lift": 7.68,
+        "co_orders": 2897
+      }
+    ],
+    "SKU-1241": [
+      {
+        "sku": "SKU-0166",
+        "name": "Chitale Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 30.0,
+        "support": 0.04133,
+        "confidence": 0.968,
+        "lift": 21.65,
+        "co_orders": 2896
+      },
+      {
+        "sku": "SKU-1421",
+        "name": "Maggi 2-Min Masala Noodles (70g)",
+        "category": "Instant & Frozen",
+        "unit_price_inr": 265.0,
+        "support": 0.04133,
+        "confidence": 0.968,
+        "lift": 14.06,
+        "co_orders": 2896
+      },
+      {
+        "sku": "SKU-0161",
+        "name": "Haldiram Classic Salted Chips (75g)",
+        "category": "Snacks & Namkeen",
+        "unit_price_inr": 40.0,
+        "support": 0.04134,
+        "confidence": 0.969,
+        "lift": 8.05,
+        "co_orders": 2897
+      }
+    ]
+  },
+  "top_combos": [
+    {
+      "antecedent": "SKU-0401",
+      "consequent": "SKU-0561",
+      "antecedent_name": "Modern Whole Wheat Bread (200g)",
+      "consequent_name": "Amul Taaza Toned Milk (200g)",
+      "co_orders": 8628
+    },
+    {
+      "antecedent": "SKU-0161",
+      "consequent": "SKU-0401",
+      "antecedent_name": "Haldiram Classic Salted Chips (75g)",
+      "consequent_name": "Modern Whole Wheat Bread (200g)",
+      "co_orders": 5284
+    },
+    {
+      "antecedent": "SKU-0001",
+      "consequent": "SKU-0401",
+      "antecedent_name": "Tata Tea Assam Gold Tea (100g)",
+      "consequent_name": "Modern Whole Wheat Bread (200g)",
+      "co_orders": 5282
+    },
+    {
+      "antecedent": "SKU-0001",
+      "consequent": "SKU-0161",
+      "antecedent_name": "Tata Tea Assam Gold Tea (100g)",
+      "consequent_name": "Haldiram Classic Salted Chips (75g)",
+      "co_orders": 5281
+    },
+    {
+      "antecedent": "SKU-0001",
+      "consequent": "SKU-0561",
+      "antecedent_name": "Tata Tea Assam Gold Tea (100g)",
+      "consequent_name": "Amul Taaza Toned Milk (200g)",
+      "co_orders": 5281
+    },
+    {
+      "antecedent": "SKU-0161",
+      "consequent": "SKU-0561",
+      "antecedent_name": "Haldiram Classic Salted Chips (75g)",
+      "consequent_name": "Amul Taaza Toned Milk (200g)",
+      "co_orders": 5280
+    },
+    {
+      "antecedent": "SKU-0002",
+      "consequent": "SKU-0162",
+      "antecedent_name": "Brooke Bond Assam Gold Tea (100g)",
+      "consequent_name": "Balaji Classic Salted Chips (75g)",
+      "co_orders": 4325
+    },
+    {
+      "antecedent": "SKU-0002",
+      "consequent": "SKU-0404",
+      "antecedent_name": "Brooke Bond Assam Gold Tea (100g)",
+      "consequent_name": "Wibs Whole Wheat Bread (200g)",
+      "co_orders": 4325
+    },
+    {
+      "antecedent": "SKU-0002",
+      "consequent": "SKU-0764",
+      "antecedent_name": "Brooke Bond Assam Gold Tea (100g)",
+      "consequent_name": "KisanConnect Desi Tomatoes (250g)",
+      "co_orders": 4324
+    },
+    {
+      "antecedent": "SKU-0162",
+      "consequent": "SKU-0404",
+      "antecedent_name": "Balaji Classic Salted Chips (75g)",
+      "consequent_name": "Wibs Whole Wheat Bread (200g)",
+      "co_orders": 4324
+    },
+    {
+      "antecedent": "SKU-0162",
+      "consequent": "SKU-0764",
+      "antecedent_name": "Balaji Classic Salted Chips (75g)",
+      "consequent_name": "KisanConnect Desi Tomatoes (250g)",
+      "co_orders": 4324
+    },
+    {
+      "antecedent": "SKU-0404",
+      "consequent": "SKU-0764",
+      "antecedent_name": "Wibs Whole Wheat Bread (200g)",
+      "consequent_name": "KisanConnect Desi Tomatoes (250g)",
+      "co_orders": 4324
+    },
+    {
+      "antecedent": "SKU-0003",
+      "consequent": "SKU-0565",
+      "antecedent_name": "Wagh Bakri Assam Gold Tea (100g)",
+      "consequent_name": "Provilac Taaza Toned Milk (200g)",
+      "co_orders": 3587
+    },
+    {
+      "antecedent": "SKU-0003",
+      "consequent": "SKU-0170",
+      "antecedent_name": "Wagh Bakri Assam Gold Tea (100g)",
+      "consequent_name": "Balaji Aloo Bhujia (75g)",
+      "co_orders": 3585
+    },
+    {
+      "antecedent": "SKU-0170",
+      "consequent": "SKU-0565",
+      "antecedent_name": "Balaji Aloo Bhujia (75g)",
+      "consequent_name": "Provilac Taaza Toned Milk (200g)",
+      "co_orders": 3585
+    },
+    {
+      "antecedent": "SKU-0401",
+      "consequent": "SKU-0565",
+      "antecedent_name": "Modern Whole Wheat Bread (200g)",
+      "consequent_name": "Provilac Taaza Toned Milk (200g)",
+      "co_orders": 3356
+    },
+    {
+      "antecedent": "SKU-0561",
+      "consequent": "SKU-0565",
+      "antecedent_name": "Amul Taaza Toned Milk (200g)",
+      "consequent_name": "Provilac Taaza Toned Milk (200g)",
+      "co_orders": 3352
+    },
+    {
+      "antecedent": "SKU-0565",
+      "consequent": "SKU-0567",
+      "antecedent_name": "Provilac Taaza Toned Milk (200g)",
+      "consequent_name": "FarmFresh Taaza Toned Milk (200g)",
+      "co_orders": 3352
+    },
+    {
+      "antecedent": "SKU-0401",
+      "consequent": "SKU-0567",
+      "antecedent_name": "Modern Whole Wheat Bread (200g)",
+      "consequent_name": "FarmFresh Taaza Toned Milk (200g)",
+      "co_orders": 3351
+    },
+    {
+      "antecedent": "SKU-0561",
+      "consequent": "SKU-0567",
+      "antecedent_name": "Amul Taaza Toned Milk (200g)",
+      "consequent_name": "FarmFresh Taaza Toned Milk (200g)",
+      "co_orders": 3351
+    }
+  ]
+}
